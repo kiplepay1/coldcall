@@ -1,0 +1,14 @@
+{
+  "name": "coldcall-weekly-pull",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scheduled automation: pulls the weekly source file and merges it into the shared Firestore workbook the Cold Calling Command Center reads from.",
+  "main": "weekly-pull.js",
+  "scripts": {
+    "pull": "node weekly-pull.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.3.0",
+    "xlsx": "^0.18.5"
+  }
+}
