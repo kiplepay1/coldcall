@@ -94,7 +94,7 @@ const Auth = (() => {
         </button>
         <div class="auth-spinner" id="auth-spinner" style="display:none;"></div>
         <div class="auth-error" id="auth-error"></div>
-        <div class="auth-foot">Restricted to approved PRESMA team members only.</div>
+        <div class="auth-foot">Restricted to approved by Admin.</div>
       </div>
     `;
     document.getElementById("google-signin-btn").addEventListener("click", signIn);
